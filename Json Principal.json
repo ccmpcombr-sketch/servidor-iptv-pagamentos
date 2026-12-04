@@ -12,7 +12,7 @@
     },
     {
       "nome": "CCMP + 03",
-      "url": "http://cdnserves.bid"
+      "url": "http://rzen3840.online:80"
     },
     {
       "nome": "CCMP + 04",
@@ -28,27 +28,27 @@
     },
     {
       "nome": "CCMP + 07",
-      "url": "http://209.14.85.39:80"
+      "url": "http://rzen3840.site:80"
     },
     {
       "nome": "CCMP + 08",
-      "url": "http://38.100.203.116:80"
+      "url": "http://ryzeen.uk:80"
     },
     {
       "nome": "CCMP + 09",
-      "url": "http://190.102.41.156:80"
+      "url": "http://ryzeen.xyz:80"
     },
     {
       "nome": "CCMP + 10",
-      "url": "http://209.14.88.175:80"
+      "url": "http://brplayer.xyz:80"
     },
     {
       "nome": "CCMP + 11",
-      "url": "http://209.14.88.176:80"
+      "url": "http://ryzeen.xyz:80"
     },
     {
       "nome": "CCMP + 12",
-      "url": "http://178.92.162.16:80"
+      "url": "http://brplayer.xyz:80"
     }
   ],
   "capas_categorias": {
@@ -109,6 +109,9 @@
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Comedia%20%E2%9C%94%EF%B8%8F/Comedia_05.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Comedia%20%E2%9C%94%EF%B8%8F/Comedia_06.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Comedia%20%E2%9C%94%EF%B8%8F/Comedia_07.json",
+      "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Crime%20%E2%9C%94%EF%B8%8F/Crimes_01.json",
+      "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Document%C3%A1rio%20%E2%9C%94%EF%B8%8F/Document%C3%A1rios_01.json",
+      "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Document%C3%A1rio%20%E2%9C%94%EF%B8%8F/Document%C3%A1rios_02.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Drama%20%E2%9C%94%EF%B8%8F/Drama_01.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Drama%20%E2%9C%94%EF%B8%8F/Drama_02.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Drama%20%E2%9C%94%EF%B8%8F/Drama_03.json",
@@ -117,7 +120,9 @@
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Drama%20%E2%9C%94%EF%B8%8F/Drama_06.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Drama%20%E2%9C%94%EF%B8%8F/Drama_07.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Dublagem%20Nao%20Oficial%20%E2%9C%94%EF%B8%8F/Dublagem%20Nao%20Oficial_01.json",
+      "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Especial%20de%20Natal%20%E2%AD%90/Especial%20de%20Natal_01.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Especial%20Infantil%20%E2%9C%94%EF%B8%8F/Especial%20Infantil_01.json",
+      "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Esportes%20%E2%9C%94%EF%B8%8F/Esportes_01.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Familia%20%E2%9C%94%EF%B8%8F/Fam%C3%ADlia_01.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Fantasia%20%E2%9C%94%EF%B8%8F/Fantasia_01.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Faroeste%20%E2%9C%94%EF%B8%8F/Faroeste_01.json",
@@ -126,15 +131,18 @@
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Nacionais%20%E2%9C%94%EF%B8%8F/Nacionais_01.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Nacionais%20%E2%9C%94%EF%B8%8F/Nacionais_02.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Nacionais%20%E2%9C%94%EF%B8%8F/Nacionais_03.json",
-      "https://github.com/ccmpcombr-sketch/servidor-iptv-A/blob/main/Filmes/%E2%99%A6%EF%B8%8F%20Religiosos%20%E2%9C%94%EF%B8%8F/Religiosos_01.json",
+      "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Religiosos%20%E2%9C%94%EF%B8%8F/Religiosos_01.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Romance%20%E2%9C%94%EF%B8%8F/Romance_01.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Romance%20%E2%9C%94%EF%B8%8F/Romance_02.json",
+      "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Stand%20Up%20Comedy%20%E2%9C%94%EF%B8%8F/Stand%20Up%20Comedy_01.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Suspense%20%E2%9C%94%EF%B8%8F/Suspense_01.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Suspense%20%E2%9C%94%EF%B8%8F/Suspense_02.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Terror%20%E2%98%A0/Terror_01.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Terror%20%E2%98%A0/Terror_02.json",
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Terror%20%E2%98%A0/Terror_03.json",
-      "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Terror%20%E2%98%A0/Terror_04.json"
+      "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8F%20Terror%20%E2%98%A0/Terror_04.json",
+      "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%99%A6%EF%B8%8FTop%20%20Lan%C3%A7amentos%202026%20%20%E2%AD%90/Top%20%20Lan%C3%A7amentos%202026-01.json",
+      "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%AD%90%20ReelsShorts/ReelsShorts_01.json"
     ],
     "series": [
       "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv/refs/heads/main/Series/%E2%99%A6%EF%B8%8F%20AMC%20Plus.json",
