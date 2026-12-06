@@ -1,0 +1,142 @@
+{
+  "logo": "https://raw.githubusercontent.com/ccmpcombr-sketch/CAPAS/refs/heads/main/ao%20vivo/ic_launcher.png",
+  "player_background": "https://raw.githubusercontent.com/ccmpcombr-sketch/CAPAS/refs/heads/main/usuarios/Fundo%20gif.gif",
+  "servidores": [
+    {
+      "nome": "CCMP + 01",
+      "url": "http://rzen3840.online"
+    },
+    {
+      "nome": "CCMP + 02",
+      "url": "http://cdnplaynewcast.fun"
+    },
+    {
+      "nome": "CCMP + 03",
+      "url": "http://cdnserves.bid"
+    },
+    {
+      "nome": "CCMP + 04",
+      "url": "http://rzen3840.site"
+    },
+    {
+      "nome": "CCMP + 05",
+      "url": "http://cdnserves.bid"
+    },
+    {
+      "nome": "CCMP + 06",
+      "url": "http://reservaserve.org.uk"
+    },
+    {
+      "nome": "CCMP + 07",
+      "url": "http://209.14.85.39:80"
+    },
+    {
+      "nome": "CCMP + 08",
+      "url": "http://38.100.203.116:80"
+    },
+    {
+      "nome": "CCMP + 09",
+      "url": "http://190.102.41.156:80"
+    },
+    {
+      "nome": "CCMP + 10",
+      "url": "http://209.14.88.175:80"
+    },
+    {
+      "nome": "CCMP + 11",
+      "url": "http://209.14.88.176:80"
+    },
+    {
+      "nome": "CCMP + 12",
+      "url": "http://178.92.162.16:80"
+    }
+  ],
+  "json_externos": {
+    "relshorts": [
+      "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-A/refs/heads/main/Filmes/%E2%AD%90%20ReelsShorts/ReelsShorts_01.json"
+    ]
+  },
+  "lancamentos": [
+    "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/Atualiza%C3%A7%C3%B5es-RelShorts/Lan%C3%A7amentos.json",
+    "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/Atualiza%C3%A7%C3%B5es-RelShorts/Novidades.json"
+  ],
+  "pagamentos": {
+    "1": {
+      "nome": "1 mês(es)",
+      "valor": 15,
+      "pixKey": "00020126360014br.gov.bcb.pix0114+5569993068904520400005303986540515.005802BR5921MARIZA AVILA PELENTIR6015PRESIDENTE MEDI62070503***630438DA",
+      "qrCode": "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/QR-Cod-Guilherme/1%C2%B0%20Um%20M%C3%AAs.png"
+    },
+    "2": {
+      "nome": "2 mês(es)",
+      "valor": 30,
+      "pixKey": "00020126360014br.gov.bcb.pix0114+5569993068904520400005303986540530.005802BR5921MARIZA AVILA PELENTIR6015PRESIDENTE MEDI62070503***630423CA",
+      "qrCode": "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/QR-Cod-Guilherme/2%C2%B0%20Dois%20Meses.png"
+    },
+    "3": {
+      "nome": "3 mês(es)",
+      "valor": 45,
+      "pixKey": "00020126360014br.gov.bcb.pix0114+5569993068904520400005303986540545.005802BR5921MARIZA AVILA PELENTIR6015PRESIDENTE MEDI62070503***63048BC5",
+      "qrCode": "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/QR-Cod-Guilherme/3%C2%B0%20Tr%C3%AAs%20Meses.png"
+    },
+    "4": {
+      "nome": "4 mês(es)",
+      "valor": 60,
+      "pixKey": "00020126360014br.gov.bcb.pix0114+5569993068904520400005303986540560.005802BR5921MARIZA AVILA PELENTIR6015PRESIDENTE MEDI62070503***630490D5",
+      "qrCode": "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/QR-Cod-Guilherme/4%C2%B0%20Quatro%20Meses.png"
+    },
+    "5": {
+      "nome": "5 mês(es)",
+      "valor": 75,
+      "pixKey": "00020126360014br.gov.bcb.pix0114+5569993068904520400005303986540575.005802BR5921MARIZA AVILA PELENTIR6015PRESIDENTE MEDI62070503***6304152F",
+      "qrCode": "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/QR-Cod-Guilherme/5%C2%B0%20Cinco%20Meses.png"
+    },
+    "6": {
+      "nome": "6 mês(es)",
+      "valor": 90,
+      "pixKey": "00020126360014br.gov.bcb.pix0114+5569993068904520400005303986540590.005802BR5921MARIZA AVILA PELENTIR6015PRESIDENTE MEDI62070503***630455D5",
+      "qrCode": "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/QR-Cod-Guilherme/6%C2%B0%20Seis%20Meses.png"
+    },
+    "7": {
+      "nome": "7 mês(es)",
+      "valor": 105,
+      "pixKey": "00020126360014br.gov.bcb.pix0114+55699930689045204000053039865406105.005802BR5921MARIZA AVILA PELENTIR6015PRESIDENTE MEDI62070503***63048AA1",
+      "qrCode": "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/QR-Cod-Guilherme/7%C2%B0%20Sete%20Meses.png"
+    },
+    "8": {
+      "nome": "8 mês(es)",
+      "valor": 120,
+      "pixKey": "00020126360014br.gov.bcb.pix0114+55699930689045204000053039865406120.005802BR5921MARIZA AVILA PELENTIR6015PRESIDENTE MEDI62070503***630491B1",
+      "qrCode": "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/QR-Cod-Guilherme/8%C2%B0%20Oito%20Meses.png"
+    },
+    "9": {
+      "nome": "9 mês(es)",
+      "valor": 135,
+      "pixKey": "00020126360014br.gov.bcb.pix0114+55699930689045204000053039865406135.005802BR5921MARIZA AVILA PELENTIR6015PRESIDENTE MEDI62070503***6304144B",
+      "qrCode": "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/QR-Cod-Guilherme/9%C2%B0%20Nove%20Meses.png"
+    },
+    "10": {
+      "nome": "10 mês(es)",
+      "valor": 150,
+      "pixKey": "00020126360014br.gov.bcb.pix0114+55699930689045204000053039865406150.005802BR5921MARIZA AVILA PELENTIR6015PRESIDENTE MEDI62070503***6304C9E2",
+      "qrCode": "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/QR-Cod-Guilherme/10%C2%B0%20Dez%20Meses.png"
+    },
+    "11": {
+      "nome": "11 mês(es)",
+      "valor": 165,
+      "pixKey": "00020126360014br.gov.bcb.pix0114+55699930689045204000053039865406165.005802BR5921MARIZA AVILA PELENTIR6015PRESIDENTE MEDI62070503***6304A754",
+      "qrCode": "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/QR-Cod-Guilherme/11%C2%B0%20Onze%20Meses.png"
+    },
+    "12": {
+      "nome": "12 mês(es)",
+      "valor": 180,
+      "pixKey": "00020126360014br.gov.bcb.pix0114+55699930689045204000053039865406180.005802BR5921MARIZA AVILA PELENTIR6015PRESIDENTE MEDI62070503***6304E7AE",
+      "qrCode": "https://raw.githubusercontent.com/ccmpcombr-sketch/servidor-iptv-pagamentos/refs/heads/main/QR-Cod-Guilherme/12%C2%B0%20Doze%20Meses.png"
+    }
+  },
+  "Login": {
+    "fonte": "4986585849162533180+09490492990600",
+    "chave": "8640196462054+298853199950930849324104976"
+  },
+  "suporte": "https://wa.me/+5569993068904"
+}
