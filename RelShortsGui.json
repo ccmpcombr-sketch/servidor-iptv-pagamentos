@@ -4,51 +4,43 @@
   "servidores": [
     {
       "nome": "CCMP + 01",
-      "url": "http://rzen3840.online"
+      "url": "http://cdn3rzn.xyz:80"
     },
     {
       "nome": "CCMP + 02",
-      "url": "http://cdnplaynewcast.fun"
+      "url": "http://cdnserves.bid:80"
     },
     {
       "nome": "CCMP + 03",
-      "url": "http://cdnserves.bid"
+      "url": "http://ryzeen.xyz:80"
     },
     {
       "nome": "CCMP + 04",
-      "url": "http://rzen3840.site"
-    },
-    {
-      "nome": "CCMP + 05",
       "url": "http://cdnserves.bid"
     },
     {
-      "nome": "CCMP + 06",
+      "nome": "CCMP + 05",
       "url": "http://reservaserve.org.uk"
     },
     {
+      "nome": "CCMP + 06",
+      "url": "http://ryzeen.uk:80"
+    },
+    {
       "nome": "CCMP + 07",
-      "url": "http://209.14.85.39:80"
+      "url": "http://ryzeen.xyz:80"
     },
     {
       "nome": "CCMP + 08",
-      "url": "http://38.100.203.116:80"
+      "url": "http://brplayer.xyz:80"
     },
     {
       "nome": "CCMP + 09",
-      "url": "http://190.102.41.156:80"
+      "url": "http://ryzeen.xyz:80"
     },
     {
       "nome": "CCMP + 10",
-      "url": "http://209.14.88.175:80"
-    },
-    {
-      "nome": "CCMP + 11",
-      "url": "http://209.14.88.176:80"
-    },
-    {
-      "nome": "CCMP + 12",
-      "url": "http://178.92.162.16:80"
+      "url": "http://brplayer.xyz:80"
     }
   ],
   "json_externos": {
