@@ -4,35 +4,35 @@
   "servidores": [
     {
       "nome": "CCMP + 01",
-      "url": "http://rzen3840.online"
+      "url": "http://cdn3rzn.xyz:80"
     },
     {
       "nome": "CCMP + 02",
-      "url": "http://cdnplaynewcast.fun"
+      "url": "http://cdnserves.bid:80"
     },
     {
       "nome": "CCMP + 03",
-      "url": "http://rzen3840.online:80"
+      "url": "http://ryzeen.xyz:80"
     },
     {
       "nome": "CCMP + 04",
-      "url": "http://rzen3840.site"
-    },
-    {
-      "nome": "CCMP + 05",
       "url": "http://cdnserves.bid"
     },
     {
-      "nome": "CCMP + 06",
+      "nome": "CCMP + 05",
       "url": "http://reservaserve.org.uk"
     },
     {
+      "nome": "CCMP + 06",
+      "url": "http://ryzeen.uk:80"
+    },
+    {
       "nome": "CCMP + 07",
-      "url": "http://rzen3840.site:80"
+      "url": "http://ryzeen.xyz:80"
     },
     {
       "nome": "CCMP + 08",
-      "url": "http://ryzeen.uk:80"
+      "url": "http://brplayer.xyz:80"
     },
     {
       "nome": "CCMP + 09",
@@ -40,14 +40,6 @@
     },
     {
       "nome": "CCMP + 10",
-      "url": "http://brplayer.xyz:80"
-    },
-    {
-      "nome": "CCMP + 11",
-      "url": "http://ryzeen.xyz:80"
-    },
-    {
-      "nome": "CCMP + 12",
       "url": "http://brplayer.xyz:80"
     }
   ],
