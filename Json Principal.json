@@ -20,11 +20,11 @@
     },
     {
       "nome": "CCMP + 05",
-      "url": "http://reservaserve.org.uk"
+      "url": "http://ryzeen.uk:80"
     },
     {
       "nome": "CCMP + 06",
-      "url": "http://ryzeen.uk:80"
+      "url": "http://ryzeen.xyz:80"
     },
     {
       "nome": "CCMP + 07",
@@ -41,6 +41,22 @@
     {
       "nome": "CCMP + 10",
       "url": "http://brplayer.xyz:80"
+    },
+    {
+      "nome": "CCMP + 11",
+      "url": "https://cdnserves.bid"
+    },
+    {
+      "nome": "CCMP + 12",
+      "url": "http://ryzeenm3u.xyz:80"
+    },
+    {
+      "nome": "CCMP + 12+1",
+      "url": "http://rzn2.click:80"
+    },
+    {
+      "nome": "CCMP + 14",
+      "url": "http://cdn3rzn.xyz:80"
     }
   ],
   "capas_categorias": {
